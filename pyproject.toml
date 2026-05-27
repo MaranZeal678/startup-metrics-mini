@@ -1,0 +1,8 @@
+[project]
+name = "startup-metrics-mini"
+version = "0.1.0"
+description = "Small startup metrics CLI"
+requires-python = ">=3.9"
+
+[project.scripts]
+startup-metrics-mini = "startup_metrics_mini.__main__:main"
